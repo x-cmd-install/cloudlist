@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,060 · **Forks**: 133 · **Open issues**: 106 · **Contributors**: 41
+- **Stars**: 1,060 · **Forks**: 135 · **Open issues**: 108 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 476 · **Open PRs**: 0 · **Closed issues**: 106 · **Open issues**: 0 · **Commits**: 1031
+- **Releases**: 19 · **Merged PRs**: 476 · **Open PRs**: 8 · **Closed issues**: 106 · **Open issues**: 2 · **Commits**: 1031
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 8 | 0 | 3 | 0 | 6 |
-| last60d | 2026-10-01 | 2 | 36 | 0 | 29 | 0 | 61 |
-| 90d | 2026-09-01 | 2 | 37 | 0 | 29 | 0 | 62 |
-| last180d | 2026-06-03 | 2 | 42 | 0 | 30 | 0 | 72 |
-| 360d | 2025-12-05 | 4 | 61 | 0 | 39 | 0 | 120 |
-| last720d | 2024-12-10 | 7 | 123 | 0 | 59 | 0 | 292 |
+| 30d | 2026-11-01 | 0 | 8 | 8 | 3 | 2 | 6 |
+| last60d | 2026-10-02 | 2 | 36 | 8 | 29 | 2 | 61 |
+| 90d | 2026-09-02 | 2 | 37 | 8 | 29 | 2 | 62 |
+| last180d | 2026-06-04 | 2 | 42 | 8 | 30 | 2 | 72 |
+| 360d | 2025-12-06 | 4 | 61 | 8 | 39 | 2 | 120 |
+| last720d | 2024-12-11 | 7 | 123 | 8 | 59 | 2 | 292 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for cloudlist lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:43:58Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:09:41Z._
