@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 31 | 1 | 16 | 1 | 31 |
-| last60d | 2026-10-13 | 2 | 43 | 1 | 24 | 1 | 46 |
-| 90d | 2026-09-13 | 2 | 64 | 1 | 44 | 1 | 89 |
-| last180d | 2026-06-15 | 2 | 68 | 1 | 45 | 1 | 98 |
-| 360d | 2025-12-17 | 4 | 87 | 1 | 54 | 1 | 145 |
-| last720d | 2024-12-22 | 7 | 147 | 1 | 73 | 1 | 316 |
+| 30d | 2026-11-13 | 0 | 31 | 1 | 16 | 1 | 30 |
+| last60d | 2026-10-14 | 2 | 39 | 1 | 20 | 1 | 40 |
+| 90d | 2026-09-14 | 2 | 63 | 1 | 44 | 1 | 88 |
+| last180d | 2026-06-16 | 2 | 68 | 1 | 45 | 1 | 97 |
+| 360d | 2025-12-18 | 4 | 87 | 1 | 54 | 1 | 142 |
+| last720d | 2024-12-23 | 7 | 147 | 1 | 73 | 1 | 316 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for cloudlist lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:33:28Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:07:49Z._
