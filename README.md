@@ -14,25 +14,15 @@ x install cloudlist
 
 ## Code insight
 
-Total: **23,263** lines of code across **168** files in the top 5 languages.
+Total: **23,418** lines of code across **168** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 23,188 | 1,490 | 3,370 | 158 |
+| Go | 23,343 | 1,499 | 3,377 | 158 |
 | Yaml | 48 | 67 | 9 | 1 |
 | Makefile | 16 | 2 | 2 | 1 |
 | Dockerfile | 11 | 0 | 4 | 1 |
 | Markdown | 0 | 755 | 385 | 7 |
-
-## OpenSSF Scorecard
-
-Overall score: **6.2 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,064 · **Forks**: 134 · **Open issues**: 122 · **Contributors**: 44
+- **Stars**: 1,064 · **Forks**: 135 · **Open issues**: 122 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 504 · **Open PRs**: 2 · **Closed issues**: 121 · **Open issues**: 1 · **Commits**: 1059
+- **Releases**: 19 · **Merged PRs**: 505 · **Open PRs**: 1 · **Closed issues**: 121 · **Open issues**: 1 · **Commits**: 1060
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 32 | 2 | 16 | 1 | 31 |
-| last60d | 2026-10-15 | 1 | 40 | 2 | 20 | 1 | 41 |
-| 90d | 2026-09-15 | 2 | 64 | 2 | 44 | 1 | 89 |
-| last180d | 2026-06-17 | 2 | 69 | 2 | 44 | 1 | 98 |
-| 360d | 2025-12-19 | 4 | 88 | 2 | 54 | 1 | 143 |
-| last720d | 2024-12-24 | 7 | 148 | 2 | 73 | 1 | 317 |
+| 30d | 2026-11-15 | 0 | 33 | 1 | 16 | 1 | 32 |
+| last60d | 2026-10-16 | 1 | 41 | 1 | 20 | 1 | 42 |
+| 90d | 2026-09-16 | 2 | 65 | 1 | 44 | 1 | 90 |
+| last180d | 2026-06-18 | 2 | 70 | 1 | 44 | 1 | 99 |
+| 360d | 2025-12-20 | 4 | 89 | 1 | 54 | 1 | 144 |
+| last720d | 2024-12-25 | 7 | 149 | 1 | 73 | 1 | 318 |
 
 ## Release assets
 
@@ -88,4 +78,4 @@ Install metadata for cloudlist lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:30:30Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:01:28Z._
