@@ -38,7 +38,7 @@ Total: **23,418** lines of code across **168** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,064 · **Forks**: 135 · **Open issues**: 122 · **Contributors**: 45
+- **Stars**: 1,065 · **Forks**: 135 · **Open issues**: 122 · **Contributors**: 45
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **23,418** lines of code across **168** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 32 | 1 | 16 | 1 | 32 |
-| last60d | 2026-10-20 | 1 | 39 | 1 | 19 | 1 | 42 |
-| 90d | 2026-09-20 | 2 | 65 | 1 | 44 | 1 | 90 |
-| last180d | 2026-06-22 | 2 | 70 | 1 | 44 | 1 | 99 |
-| 360d | 2025-12-24 | 4 | 89 | 1 | 54 | 1 | 144 |
-| last720d | 2024-12-29 | 7 | 149 | 1 | 73 | 1 | 318 |
+| 30d | 2026-11-20 | 0 | 32 | 1 | 16 | 1 | 32 |
+| last60d | 2026-10-21 | 1 | 39 | 1 | 19 | 1 | 42 |
+| 90d | 2026-09-21 | 2 | 65 | 1 | 44 | 1 | 90 |
+| last180d | 2026-06-23 | 2 | 70 | 1 | 44 | 1 | 99 |
+| 360d | 2025-12-25 | 4 | 89 | 1 | 54 | 1 | 144 |
+| last720d | 2024-12-30 | 7 | 148 | 1 | 73 | 1 | 318 |
 
 ## Release assets
 
@@ -78,4 +78,4 @@ Install metadata for cloudlist lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:27:04Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:17:13Z._
