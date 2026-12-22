@@ -24,6 +24,16 @@ Total: **23,418** lines of code across **168** files in the top 5 languages.
 | Dockerfile | 11 | 0 | 4 | 1 |
 | Markdown | 0 | 755 | 385 | 7 |
 
+## OpenSSF Scorecard
+
+Overall score: **6.2 / 10**
+
+Lowest-scoring checks:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## Source
 
 - **Upstream**: <https://github.com/projectdiscovery/cloudlist>
@@ -33,27 +43,27 @@ Total: **23,418** lines of code across **168** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.5.1` (2026-10-27)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-21
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 1,065 · **Forks**: 135 · **Open issues**: 122 · **Contributors**: 45
+- **Stars**: 1,064 · **Forks**: 135 · **Open issues**: 122 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 505 · **Open PRs**: 2 · **Closed issues**: 121 · **Open issues**: 1 · **Commits**: 1060
+- **Releases**: 19 · **Merged PRs**: 506 · **Open PRs**: 1 · **Closed issues**: 121 · **Open issues**: 1 · **Commits**: 1061
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 31 | 2 | 15 | 1 | 30 |
-| last60d | 2026-10-22 | 1 | 39 | 2 | 19 | 1 | 37 |
-| 90d | 2026-09-22 | 2 | 65 | 2 | 44 | 1 | 90 |
-| last180d | 2026-06-24 | 2 | 69 | 2 | 44 | 1 | 94 |
-| 360d | 2025-12-26 | 4 | 89 | 2 | 54 | 1 | 143 |
-| last720d | 2024-12-31 | 7 | 148 | 2 | 73 | 1 | 318 |
+| 30d | 2026-11-22 | 0 | 32 | 1 | 15 | 1 | 31 |
+| last60d | 2026-10-23 | 1 | 40 | 1 | 19 | 1 | 38 |
+| 90d | 2026-09-23 | 2 | 66 | 1 | 44 | 1 | 91 |
+| last180d | 2026-06-25 | 2 | 70 | 1 | 44 | 1 | 95 |
+| 360d | 2025-12-27 | 4 | 90 | 1 | 54 | 1 | 144 |
+| last720d | 2025-01-01 | 7 | 149 | 1 | 73 | 1 | 319 |
 
 ## Release assets
 
@@ -87,4 +97,4 @@ Install metadata for cloudlist lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:53:47Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:58:21Z._

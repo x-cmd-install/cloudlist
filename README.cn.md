@@ -24,6 +24,16 @@ x install cloudlist
 | Dockerfile | 11 | 0 | 4 | 1 |
 | Markdown | 0 | 755 | 385 | 7 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **6.2 / 10**
+
+评分最低的几项:
+
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/projectdiscovery/cloudlist>
@@ -33,27 +43,27 @@ x install cloudlist
 ## 发布
 
 - **最新版本**: `v1.5.1` (2026-10-27)
-- **最近提交**: 2026-12-14
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 1,065 · **Fork**: 135 · **开放 issue**: 122 · **贡献者**: 45
+- **Star**: 1,064 · **Fork**: 135 · **开放 issue**: 122 · **贡献者**: 45
 
 ## 累计统计
 
-- **发布数**: 19 · **已合并 PR**: 505 · **开放 PR**: 2 · **已关闭 issue**: 121 · **开放 issue**: 1 · **提交数**: 1060
+- **发布数**: 19 · **已合并 PR**: 506 · **开放 PR**: 1 · **已关闭 issue**: 121 · **开放 issue**: 1 · **提交数**: 1061
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 31 | 2 | 15 | 1 | 30 |
-| last60d | 2026-10-22 | 1 | 39 | 2 | 19 | 1 | 37 |
-| 90d | 2026-09-22 | 2 | 65 | 2 | 44 | 1 | 90 |
-| last180d | 2026-06-24 | 2 | 69 | 2 | 44 | 1 | 94 |
-| 360d | 2025-12-26 | 4 | 89 | 2 | 54 | 1 | 143 |
-| last720d | 2024-12-31 | 7 | 148 | 2 | 73 | 1 | 318 |
+| 30d | 2026-11-22 | 0 | 32 | 1 | 15 | 1 | 31 |
+| last60d | 2026-10-23 | 1 | 40 | 1 | 19 | 1 | 38 |
+| 90d | 2026-09-23 | 2 | 66 | 1 | 44 | 1 | 91 |
+| last180d | 2026-06-25 | 2 | 70 | 1 | 44 | 1 | 95 |
+| 360d | 2025-12-27 | 4 | 90 | 1 | 54 | 1 | 144 |
+| last720d | 2025-01-01 | 7 | 149 | 1 | 73 | 1 | 319 |
 
 ## Release 资产
 
@@ -87,4 +97,4 @@ cloudlist 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:53:47Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:58:22Z._
