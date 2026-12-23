@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,064 · **Forks**: 135 · **Open issues**: 122 · **Contributors**: 45
+- **Stars**: 1,065 · **Forks**: 137 · **Open issues**: 122 · **Contributors**: 45
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 506 · **Open PRs**: 1 · **Closed issues**: 121 · **Open issues**: 1 · **Commits**: 1061
+- **Releases**: 19 · **Merged PRs**: 506 · **Open PRs**: 2 · **Closed issues**: 121 · **Open issues**: 1 · **Commits**: 1061
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 32 | 1 | 15 | 1 | 31 |
-| last60d | 2026-10-23 | 1 | 40 | 1 | 19 | 1 | 38 |
-| 90d | 2026-09-23 | 2 | 66 | 1 | 44 | 1 | 91 |
-| last180d | 2026-06-25 | 2 | 70 | 1 | 44 | 1 | 95 |
-| 360d | 2025-12-27 | 4 | 90 | 1 | 54 | 1 | 144 |
-| last720d | 2025-01-01 | 7 | 149 | 1 | 73 | 1 | 319 |
+| 30d | 2026-11-23 | 0 | 31 | 2 | 15 | 1 | 31 |
+| last60d | 2026-10-24 | 1 | 40 | 2 | 19 | 1 | 38 |
+| 90d | 2026-09-24 | 2 | 66 | 2 | 44 | 1 | 91 |
+| last180d | 2026-06-26 | 2 | 70 | 2 | 44 | 1 | 95 |
+| 360d | 2025-12-28 | 4 | 90 | 2 | 54 | 1 | 144 |
+| last720d | 2025-01-02 | 7 | 149 | 2 | 73 | 1 | 319 |
 
 ## Release assets
 
@@ -79,15 +79,6 @@ Lowest-scoring checks:
 | [cloudlist_1.5.1_windows_386.zip](https://github.com/projectdiscovery/cloudlist/releases/download/v1.5.1/cloudlist_1.5.1_windows_386.zip) | 36.7 MiB | `native/win/x64` |
 | [cloudlist_1.5.1_windows_amd64.zip](https://github.com/projectdiscovery/cloudlist/releases/download/v1.5.1/cloudlist_1.5.1_windows_amd64.zip) | 39.3 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **13** distros on [repology.org](https://repology.org/project/cloudlist). **5** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.5.1` | ✅ latest |
-| Nix unstable | `1.5.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for cloudlist lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `cloudlist` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -97,4 +88,4 @@ Install metadata for cloudlist lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:58:21Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:18:47Z._
