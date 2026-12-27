@@ -14,11 +14,11 @@ x install cloudlist
 
 ## 代码洞察
 
-合计: **23,826** 行代码（覆盖前 5 种语言、共 **169** 个文件）。
+合计: **24,103** 行代码（覆盖前 5 种语言、共 **170** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 23,751 | 1,498 | 3,394 | 159 |
+| Go | 24,028 | 1,498 | 3,408 | 160 |
 | Yaml | 48 | 67 | 9 | 1 |
 | Makefile | 16 | 2 | 2 | 1 |
 | Dockerfile | 11 | 0 | 4 | 1 |
@@ -43,27 +43,27 @@ x install cloudlist
 ## 发布
 
 - **最新版本**: `v1.5.1` (2026-10-27)
-- **最近提交**: 2026-12-24
+- **最近提交**: 2026-12-26
 - **Release 含资产**: 9 个
 
 ## 流行度
 
-- **Star**: 1,065 · **Fork**: 137 · **开放 issue**: 123 · **贡献者**: 46
+- **Star**: 1,065 · **Fork**: 138 · **开放 issue**: 123 · **贡献者**: 47
 
 ## 累计统计
 
-- **发布数**: 19 · **已合并 PR**: 509 · **开放 PR**: 0 · **已关闭 issue**: 123 · **开放 issue**: 0 · **提交数**: 1064
+- **发布数**: 19 · **已合并 PR**: 510 · **开放 PR**: 0 · **已关闭 issue**: 123 · **开放 issue**: 0 · **提交数**: 1065
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 34 | 0 | 17 | 0 | 34 |
-| last60d | 2026-10-27 | 1 | 41 | 0 | 20 | 0 | 41 |
-| 90d | 2026-09-27 | 2 | 69 | 0 | 46 | 0 | 94 |
-| last180d | 2026-06-29 | 2 | 73 | 0 | 46 | 0 | 98 |
-| 360d | 2025-12-31 | 4 | 92 | 0 | 56 | 0 | 147 |
-| last720d | 2025-01-05 | 7 | 152 | 0 | 75 | 0 | 322 |
+| 30d | 2026-11-27 | 0 | 35 | 0 | 17 | 0 | 22 |
+| last60d | 2026-10-28 | 0 | 42 | 0 | 20 | 0 | 41 |
+| 90d | 2026-09-28 | 2 | 70 | 0 | 46 | 0 | 95 |
+| last180d | 2026-06-30 | 2 | 74 | 0 | 46 | 0 | 99 |
+| 360d | 2026-01-01 | 4 | 93 | 0 | 56 | 0 | 148 |
+| last720d | 2025-01-06 | 7 | 153 | 0 | 75 | 0 | 323 |
 
 ## Release 资产
 
@@ -79,15 +79,6 @@ x install cloudlist
 | [cloudlist_1.5.1_windows_386.zip](https://github.com/projectdiscovery/cloudlist/releases/download/v1.5.1/cloudlist_1.5.1_windows_386.zip) | 36.7 MiB | `native/win/x64` |
 | [cloudlist_1.5.1_windows_amd64.zip](https://github.com/projectdiscovery/cloudlist/releases/download/v1.5.1/cloudlist_1.5.1_windows_amd64.zip) | 39.3 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/cloudlist) 上共有 **16** 个发行版报告此项目。**7** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.5.1` | ✅ latest |
-| Nix unstable | `1.5.1` | ✅ latest |
-
 ## 改进这些数据
 
 cloudlist 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `cloudlist` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -97,4 +88,4 @@ cloudlist 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:12:06Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T05:59:13Z._
