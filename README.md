@@ -14,11 +14,11 @@ x install cloudlist
 
 ## Code insight
 
-Total: **24,103** lines of code across **170** files in the top 5 languages.
+Total: **24,351** lines of code across **171** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 24,028 | 1,498 | 3,408 | 160 |
+| Go | 24,276 | 1,507 | 3,440 | 161 |
 | Yaml | 48 | 67 | 9 | 1 |
 | Makefile | 16 | 2 | 2 | 1 |
 | Dockerfile | 11 | 0 | 4 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,065 · **Forks**: 141 · **Open issues**: 130 · **Contributors**: 47
+- **Stars**: 1,065 · **Forks**: 142 · **Open issues**: 131 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 19 · **Merged PRs**: 511 · **Open PRs**: 9 · **Closed issues**: 123 · **Open issues**: 7 · **Commits**: 1066
+- **Releases**: 19 · **Merged PRs**: 514 · **Open PRs**: 7 · **Closed issues**: 126 · **Open issues**: 5 · **Commits**: 1069
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 36 | 9 | 17 | 7 | 23 |
-| last60d | 2026-10-29 | 0 | 43 | 9 | 20 | 7 | 42 |
-| 90d | 2026-09-29 | 2 | 71 | 9 | 46 | 7 | 96 |
-| last180d | 2026-07-01 | 2 | 75 | 9 | 46 | 7 | 100 |
-| 360d | 2026-01-02 | 4 | 94 | 9 | 56 | 7 | 149 |
-| last720d | 2025-01-07 | 7 | 154 | 9 | 75 | 7 | 324 |
+| 30d | 2026-11-29 | 0 | 39 | 7 | 20 | 5 | 26 |
+| last60d | 2026-10-30 | 0 | 46 | 7 | 23 | 5 | 45 |
+| 90d | 2026-09-30 | 2 | 74 | 7 | 49 | 5 | 99 |
+| last180d | 2026-07-02 | 2 | 78 | 7 | 49 | 5 | 103 |
+| 360d | 2026-01-03 | 4 | 97 | 7 | 59 | 5 | 152 |
+| last720d | 2025-01-08 | 7 | 157 | 7 | 78 | 5 | 327 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for cloudlist lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:56:15Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:23:18Z._
